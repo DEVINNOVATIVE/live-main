@@ -1,0 +1,107 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  background-color: #060606;
+  color: #fff;
+}
+
+.ticker-container:hover > * {
+  animation-play-state: paused;
+}
+
+.ticker-text {
+  white-space: nowrap;
+  animation: ticker 40s linear infinite; /* Adjust the duration as needed */
+  white-space: nowrap;
+}
+
+.ticker-text2 {
+  white-space: nowrap;
+  animation: ticker2 40s linear infinite; /* Adjust the duration as needed */
+  position: absolute;
+  white-space: nowrap;
+}
+@keyframes ticker {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-100%);
+  }
+}
+
+@keyframes ticker2 {
+  0% {
+    transform: translateX(100%);
+  }
+  100% {
+    transform: translateX(0%);
+  }
+}
+
+/* remove scrollbars from all sides  */
+::-webkit-scrollbar {
+  display: none;
+}
+
+/* Hide scrollbar for IE, Edge and Firefox */
+body {
+  -ms-overflow-style: none; /* IE and Edge */
+  scrollbar-width: none; /* Firefox */
+}
+
+/* Hide scrollbar for Chrome, Safari and Opera */
+body {
+  overflow: -moz-scrollbars-none;
+  scrollbar-width: none;
+}
+@layer base {
+  :root {
+    --radius: 0.5rem;
+  }
+}
+
+/* Loader */
+.circle {
+  position: relative;
+  aspect-ratio: 1;
+}
+
+.letter {
+  position: absolute;
+  top: 0;
+  left: 50%;
+  font-family: "Neue Machina Bold", sans-serif;
+  color: #af52de;
+}
+/* Loader END */
+
+video::-webkit-media-controls {
+  display: none;
+}
+
+video {
+  pointer-events: none;
+}
+
+video::-webkit-media-controls-play-button,
+video::-webkit-media-controls-start-playback-button {
+  display: none;
+}
+
+/* Loader */
+.circle {
+  position: relative;
+  aspect-ratio: 1;
+}
+
+.letter {
+  position: absolute;
+  top: 0;
+  left: 50%;
+  font-family: "Neue Machina Bold", sans-serif;
+  color: #af52de;
+}
+/* Loader END */

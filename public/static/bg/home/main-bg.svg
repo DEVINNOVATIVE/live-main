@@ -1,0 +1,91 @@
+<svg width="1441" height="1039" viewBox="0 0 1441 1039" fill="none" xmlns="http://www.w3.org/2000/svg">
+	<mask id="mask0_20_2332" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="-81" y="-214" width="1604" height="1605">
+		<circle cx="721" cy="588.833" r="802" fill="url(#paint0_radial_20_2332)" />
+	</mask>
+	<g mask="url(#mask0_20_2332)">
+		<line x1="1" y1="138.533" x2="1441" y2="138.533" stroke="white" stroke-opacity="0.09" stroke-width="0.6" />
+		<line x1="1" y1="251.033" x2="1441" y2="251.033" stroke="white" stroke-opacity="0.09" stroke-width="0.6" />
+		<line x1="1" y1="363.533" x2="1441" y2="363.533" stroke="white" stroke-opacity="0.09" stroke-width="0.6" />
+		<line x1="1" y1="476.033" x2="1441" y2="476.033" stroke="white" stroke-opacity="0.09" stroke-width="0.6" />
+		<line x1="1" y1="588.533" x2="1441" y2="588.533" stroke="white" stroke-opacity="0.09" stroke-width="0.6" />
+		<line x1="1" y1="701.033" x2="1441" y2="701.033" stroke="white" stroke-opacity="0.09" stroke-width="0.6" />
+		<line x1="1" y1="813.533" x2="1441" y2="813.533" stroke="white" stroke-opacity="0.09" stroke-width="0.6" />
+		<line x1="1" y1="926.033" x2="1441" y2="926.033" stroke="white" stroke-opacity="0.09" stroke-width="0.6" />
+		<line x1="1" y1="1038.53" x2="1441" y2="1038.53" stroke="white" stroke-opacity="0.09" stroke-width="0.6" />
+		<line x1="0.7" y1="1038.83" x2="0.700063" y2="-401.167" stroke="white" stroke-opacity="0.09" stroke-width="0.6" />
+		<line x1="111.469" y1="1038.83" x2="111.469" y2="-401.167" stroke="white" stroke-opacity="0.09" stroke-width="0.6" />
+		<line x1="222.238" y1="1038.83" x2="222.239" y2="-401.167" stroke="white" stroke-opacity="0.09" stroke-width="0.6" />
+		<line x1="333.008" y1="1038.83" x2="333.008" y2="-401.167" stroke="white" stroke-opacity="0.09" stroke-width="0.6" />
+		<line x1="443.777" y1="1038.83" x2="443.777" y2="-401.167" stroke="white" stroke-opacity="0.09" stroke-width="0.6" />
+		<line x1="554.546" y1="1038.83" x2="554.546" y2="-401.167" stroke="white" stroke-opacity="0.09" stroke-width="0.6" />
+		<line x1="665.315" y1="1038.83" x2="665.315" y2="-401.167" stroke="white" stroke-opacity="0.09" stroke-width="0.6" />
+		<line x1="776.085" y1="1038.83" x2="776.085" y2="-401.167" stroke="white" stroke-opacity="0.09" stroke-width="0.6" />
+		<line x1="886.854" y1="1038.83" x2="886.854" y2="-401.167" stroke="white" stroke-opacity="0.09" stroke-width="0.6" />
+		<line x1="997.623" y1="1038.83" x2="997.623" y2="-401.167" stroke="white" stroke-opacity="0.09" stroke-width="0.6" />
+		<line x1="1108.39" y1="1038.83" x2="1108.39" y2="-401.167" stroke="white" stroke-opacity="0.09" stroke-width="0.6" />
+		<line x1="1219.16" y1="1038.83" x2="1219.16" y2="-401.167" stroke="white" stroke-opacity="0.09" stroke-width="0.6" />
+		<line x1="1329.93" y1="1038.83" x2="1329.93" y2="-401.167" stroke="white" stroke-opacity="0.09" stroke-width="0.6" />
+		<line x1="1440.7" y1="1038.83" x2="1440.7" y2="-401.167" stroke="white" stroke-opacity="0.09" stroke-width="0.6" />
+		<path d="M111.5 239.333L111.5 263.333" stroke="url(#paint1_linear_20_2332)" />
+		<path d="M123.5 251.333L99.5 251.333" stroke="url(#paint2_linear_20_2332)" />
+		<rect opacity="0.47" x="333.5" y="252.333" width="109" height="110" fill="#130D1C" stroke="#130D1C" />
+		<rect opacity="0.47" x="887.5" y="140.333" width="110" height="110" fill="#130D1C" stroke="#130D1C" />
+		<rect opacity="0.47" x="1219.5" y="364.333" width="110" height="111" fill="#130D1C" stroke="#130D1C" />
+		<rect opacity="0.47" x="997.975" y="588.274" width="110" height="111" fill="#130D1C" stroke="#130D1C" />
+		<rect opacity="0.47" x="554.566" y="589.202" width="110" height="111" fill="#130D1C" stroke="#130D1C" />
+		<path d="M1219 239.833L1219 263.833" stroke="url(#paint3_linear_20_2332)" />
+		<path d="M1231 251.833L1207 251.833" stroke="url(#paint4_linear_20_2332)" />
+	</g>
+	<g opacity="0.75">
+		<path d="M1329 903.833L1329 927.833" stroke="url(#paint5_linear_20_2332)" />
+		<path d="M1341 915.833L1317 915.833" stroke="url(#paint6_linear_20_2332)" />
+	</g>
+	<path d="M111.5 239.333L111.5 263.333" stroke="url(#paint7_linear_20_2332)" />
+	<path d="M123.5 251.333L99.5 251.333" stroke="url(#paint8_linear_20_2332)" />
+	<defs>
+		<radialGradient id="paint0_radial_20_2332" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(721 433.333) rotate(90) scale(957.5)">
+			<stop stop-color="#D9D9D9" />
+			<stop offset="1" stop-color="#D9D9D9" stop-opacity="0" />
+		</radialGradient>
+		<linearGradient id="paint1_linear_20_2332" x1="111.5" y1="263.333" x2="111.5" y2="239.333" gradientUnits="userSpaceOnUse">
+			<stop stop-color="#FF1CF7" stop-opacity="0" />
+			<stop offset="0.50284" stop-color="#00F0FF" />
+			<stop offset="1" stop-color="#AF52DE" />
+		</linearGradient>
+		<linearGradient id="paint2_linear_20_2332" x1="99.5" y1="251.333" x2="123.5" y2="251.333" gradientUnits="userSpaceOnUse">
+			<stop stop-color="#FF1CF7" stop-opacity="0" />
+			<stop offset="0.50284" stop-color="#00F0FF" />
+			<stop offset="1" stop-color="#AF52DE" />
+		</linearGradient>
+		<linearGradient id="paint3_linear_20_2332" x1="1219" y1="263.833" x2="1219" y2="239.833" gradientUnits="userSpaceOnUse">
+			<stop stop-color="white" stop-opacity="0" />
+			<stop offset="0.50284" stop-color="white" />
+			<stop offset="1" stop-color="white" stop-opacity="0" />
+		</linearGradient>
+		<linearGradient id="paint4_linear_20_2332" x1="1207" y1="251.833" x2="1231" y2="251.833" gradientUnits="userSpaceOnUse">
+			<stop stop-color="white" stop-opacity="0" />
+			<stop offset="0.50284" stop-color="white" />
+			<stop offset="1" stop-color="white" stop-opacity="0" />
+		</linearGradient>
+		<linearGradient id="paint5_linear_20_2332" x1="1329" y1="927.833" x2="1329" y2="903.833" gradientUnits="userSpaceOnUse">
+			<stop stop-color="white" stop-opacity="0" />
+			<stop offset="0.50284" stop-color="white" />
+			<stop offset="1" stop-color="white" stop-opacity="0" />
+		</linearGradient>
+		<linearGradient id="paint6_linear_20_2332" x1="1317" y1="915.833" x2="1341" y2="915.833" gradientUnits="userSpaceOnUse">
+			<stop stop-color="white" stop-opacity="0" />
+			<stop offset="0.50284" stop-color="white" />
+			<stop offset="1" stop-color="white" stop-opacity="0" />
+		</linearGradient>
+		<linearGradient id="paint7_linear_20_2332" x1="111.5" y1="263.333" x2="111.5" y2="239.333" gradientUnits="userSpaceOnUse">
+			<stop stop-color="#DDFB24" stop-opacity="0" />
+			<stop offset="0.50284" stop-color="#DDFB24" />
+			<stop offset="1" stop-color="#DDFB24" stop-opacity="0" />
+		</linearGradient>
+		<linearGradient id="paint8_linear_20_2332" x1="99.5" y1="251.333" x2="123.5" y2="251.333" gradientUnits="userSpaceOnUse">
+			<stop stop-color="#DDFB24" stop-opacity="0" />
+			<stop offset="0.50284" stop-color="#DDFB24" />
+			<stop offset="1" stop-color="#DDFB24" stop-opacity="0" />
+		</linearGradient>
+	</defs>
+</svg>
